@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Traffic Violation Detection System
 
 ## Overview
@@ -334,3 +335,7 @@ Open `http://127.0.0.1:8000/`
 ## License
 
 Add your license or usage policy here.
+=======
+# Traffic-Violation-Detection
+AI-Based Traffic Violation Detection System using Computer Vision and Machine Learning to identify traffic violations and promote safer roads.
+>>>>>>> bec2e23b89d9c2f5c68e1b13e2f76057c9b6c72b
